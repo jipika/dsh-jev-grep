@@ -15,7 +15,8 @@
     "test-self.mjs",
     "test-runtime.mjs",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "assets"
   ],
   "scripts": {
     "test": "node --check lib/index.js && node test-self.mjs && node test-runtime.mjs"
